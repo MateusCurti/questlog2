@@ -1,0 +1,59 @@
+/* Config gerais da pag */
+body {
+    text-align: justify;
+    background-color: #7389BD
+}
+
+/* Config de titulos, alinhamento, cor, contorno e fonte */
+h1, h2, h3 {
+    text-align: center;
+    font-family: 'UnifrakturMaguntia', cursive;
+    color: #CED6E8;
+    -webkit-text-stroke: 0.5px black
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 45px;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+/* Config da área missão */
+#missoes {
+    color: white;
+    font-style: italic;
+}
+
+/* Estilização de lista */
+ol, ul {
+    list-style-type: square;
+    margin: 5;
+}
+
+/* Ccentralização de links */
+nav {
+    text-align: center;
+}
+
+/* Config de BOX */
+.caixa-personagem {
+    background-color: #ADBDE0;
+    border: 2px solid;
+    padding: auto;
+    margin: 20px;
+    border-color:#263352;
+}
+
+.caixa-info {
+    background-color: #ADBDE0;
+    border: 2.5px dotted;
+    padding: 60px;
+    margin: 150px;
+    border-color:#263352;
+}
